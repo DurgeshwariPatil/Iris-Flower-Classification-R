@@ -1,0 +1,4 @@
+"","Sensitivity","Specificity","Pos Pred Value","Neg Pred Value","Precision","Recall","F1","Prevalence","Detection Rate","Detection Prevalence","Balanced Accuracy"
+"Class: setosa",1,1,1,1,1,1,1,0.333333333333333,0.333333333333333,0.333333333333333,1
+"Class: versicolor",1,0.95,0.909090909090909,1,0.909090909090909,1,0.952380952380952,0.333333333333333,0.333333333333333,0.366666666666667,0.975
+"Class: virginica",0.9,1,1,0.952380952380952,1,0.9,0.947368421052632,0.333333333333333,0.3,0.3,0.95

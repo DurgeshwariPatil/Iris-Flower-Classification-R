@@ -1,0 +1,6 @@
+"Variable","Data_Type","Unique_Values","Missing_Values"
+"Sepal.Length","numeric",35,0
+"Sepal.Width","numeric",23,0
+"Petal.Length","numeric",43,0
+"Petal.Width","numeric",22,0
+"Species","factor",3,0

@@ -1,0 +1,2 @@
+"Model","Accuracy","Kappa","Correct_Predictions","Total_Observations"
+"Decision Tree",96.67,0.95,29,30
